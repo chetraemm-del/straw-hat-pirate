@@ -1,16 +1,22 @@
-# React + Vite
+# Straw Hat Pirates 🏴‍☠️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A frontend only web project inspired by the Straw Hat Pirates from One Piece. It showcases crew members, their stories, and their government-issued bounties with an anime-inspired design, smooth animations, and responsive layouts.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display Straw Hat Pirates crew members.
+- Showcase character stories and bounties.
+- Anime inspired user interface.
+- Smooth animations using GSAP.
+- Responsive design for different screen sizes.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Tailwind
+- GSAP
 
-## Expanding the ESLint configuration
+## Project Reflection
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I created this project because One Piece is one of my favorite anime series. It helped me improve my React.js skills, practice component-based development, and learn GSAP for animations. I also gained experience in responsive design and frontend development.
+
