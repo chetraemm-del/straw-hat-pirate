@@ -3,8 +3,6 @@ import { gsap } from "gsap";
 import { useWindowScroll } from "react-use";
 import { SplitText } from "gsap/all";
 import { FiAlignJustify } from "react-icons/fi";
-import { Link } from "react-router-dom";
-
 function Navbar() {
   const navItems = ["Home", "About", "Characters", "Bounty", "Contact"];
   const navContainerRef = useRef(null);
@@ -115,20 +113,20 @@ function Navbar() {
   return (
     <div
       ref={navContainerRef}
-      className="fixed inset-x-0 top-2 z-70 h-15 border-none mx-9"
+      className="fixed inset-x-0 top-2 z-70 h-15 border-none mx-3 sm:mx-5 md:mx-9"
     >
       <header
         ref={navRef}
-        className={`absolute w-full top-1/2 transform -translate-y-1/2 rounded-4xl py-3 px-6 ${currentScrolled > 0 ? "bg-gray-500 " : ""} transition-all duration-300 ease-in-out rounded-4xl`}
+        className={`absolute w-full top-1/2 transform -translate-y-1/2 rounded-4xl py-3 px-3 sm:px-5 md:px-6 ${currentScrolled > 0 ? "bg-gray-500 " : ""} transition-all duration-300 ease-in-out rounded-4xl`}
       >
-        <nav className="flex items-center justify-between me-12  ">
+        <nav className="flex items-center justify-between pe-10 sm:pe-12 md:pe-14 lg:pe-16">
           <div className="flex ">
             <img
               src="https://logos-world.net/wp-content/uploads/2023/03/Straw-Hat-Logo.png"
               alt="Logo"
               className="lg:w-17 w-10   "
             />
-            <h1 className="  lg:text-2xl text-[17px] hero-heading  ml-2  mt-1 text-white ">
+            <h1 className="lg:text-2xl text-[14px] sm:text-[17px] hero-heading ml-2 mt-1 text-white whitespace-nowrap">
               Chhuyyy
             </h1>
           </div>
@@ -137,12 +135,12 @@ function Navbar() {
             <div className="hidden lg:flex md:flex">
               {navItems.map((item) => (
                <div key={item}>
-                <Link
-                  to={`/#${item.toLowerCase()}`}
+                <a
+                  href={`/#${item.toLowerCase()}`}
                   className="nav-hover-btn"
                 >
                   {item}
-                </Link>
+                </a>
               </div>
               ))}
             </div>

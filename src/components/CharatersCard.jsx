@@ -7,7 +7,7 @@ function CharatersCard({ character, containerClass }) {
   return (
     <div 
       onClick={() => navigate(`/story/${character.id}`)} 
-      className={`relative cursor-pointer group overflow-hidden ${containerClass} border border-white rounded-2xl border-w`}
+      className={`relative w-full cursor-pointer group overflow-hidden ${containerClass} border border-white rounded-2xl`}
     >
       <video
         src={character.video}

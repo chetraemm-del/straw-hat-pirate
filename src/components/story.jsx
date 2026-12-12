@@ -19,36 +19,38 @@ function Story() {
   }
 
   return (
-    <div className="h-dvh bg-black text-white p-5 md:p-20 ">
-      <Link to="/" className="text-gray-400 hover:text-white transition-colors mb-10 inline-block">
+    <div className="min-h-dvh bg-black text-white px-4 py-20 sm:px-8 sm:py-24 md:px-12 lg:px-20 lg:py-24">
+      <Link to="/" className="text-gray-400 hover:text-white transition-colors mb-6 sm:mb-8 lg:mb-10 inline-block">
         ← Back to Home
       </Link>
       
-      <div className="flex gap-17">
-        <div className="rounded-3xl w-110 h-115 overflow-hidden border border-white/20 shadow-2xl shadow-emerald-500/20">
+      <div className="flex flex-col lg:flex-row gap-5 lg:gap-8 xl:gap-17">
+        <div className="w-full lg:w-[36%] lg:max-w-[440px] shrink-0 aspect-[4/5] lg:aspect-auto lg:h-[min(460px,55vh)] rounded-3xl overflow-hidden border border-white/20 shadow-2xl shadow-emerald-500/20">
           <video 
             src={character.storyVideo || character.video } 
             autoPlay loop muted 
+            playsInline
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="relative rounded-3xl w-200 h-115 overflow-hidden border border-white/20 shadow-2xl shadow-emerald-500/20">
+        <div className="relative w-full min-h-[360px] sm:min-h-[420px] lg:h-[min(460px,55vh)] rounded-3xl overflow-hidden border border-white/20 shadow-2xl shadow-emerald-500/20">
  
   <video 
     src={character.storyBgVideo} 
     autoPlay 
     loop 
     muted 
+    playsInline
     className="absolute inset-0 w-full h-full object-cover object-top"
   />
 
  
-  <div className="relative z-10 flex flex-col justify-center h-full w-full p-8 bg-gray-800/8 backdrop-blur-md">
-    <h1 className="absolute  top-4 left-8 text-5xl md:text-7xl hero-heading uppercase mb-6 opacity-60 text-emerald-500">
+  <div className="relative z-10 flex min-h-[360px] sm:min-h-[420px] lg:h-full flex-col justify-end lg:justify-center w-full p-5 sm:p-8 lg:p-10 bg-gray-900/35 sm:bg-gray-800/20 backdrop-blur-sm sm:backdrop-blur-md">
+    <h1 className="absolute top-4 left-5 sm:left-8 text-4xl sm:text-5xl md:text-7xl hero-heading uppercase mb-6 opacity-70 text-emerald-500">
       {character.name}
     </h1>
     
-    <p className="text-xl px-5 md:text-2xl mt-16 leading-relaxed font-general text-black font-light max-w-2xl">
+    <p className="text-base sm:text-xl md:text-2xl px-0 sm:px-2 lg:px-0 mt-16 sm:mt-20 leading-relaxed font-general text-white lg:text-black font-light max-w-2xl">
       {character.story}
     </p>
 
